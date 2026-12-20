@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hello world, I'm BeckyCarter131
 
-<!--
-**BeckyCarter131/BeckyCarter131** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · learning Dutch & Serbian
 
-Here are some ideas to get you started:
+> Hey there! I'm a mobile developer who enjoys CTFs. Speaks Dutch & Catalan. 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🎯 Interested in Linux and CSS
+- 💬 Ask me about CSS
+- 🗣️ Native Estonian, fluent Finnish
+- 🔭 Currently building a tool that scratches my own itch
+
+### Daily drivers
+
+- JavaScript & Node.js
+- TypeScript
+- TypeScript & Node.js
+- Kotlin
+- Bash
+
+### Languages
+
+- Learning Slovak & Lithuanian
+
+### Away from the keyboard
+
+- Into writing and films
+- Usually outside when the weather cooperates
+
+_Thanks for stopping by!_
+
+---
+
+_Programs must be written for people to read. — Harold Abelson_
